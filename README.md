@@ -8,8 +8,7 @@ findings, and privacy-preserving media options. Run `bun run previews` and open 
 browsable catalogue; it needs no server or external assets.
 
 The [human documentation](docs/_index.md) explains how to use a recipe, its architecture boundaries and the developer
-example. It is source-owned here and exported to the docs site; the [publishing runbook](.github/DOCS-PUBLISHING.md)
-describes setup, verification and recovery.
+example. It is maintained and read here. The separate docs website and its mirror workflow have been [retired](.github/DOCS-PUBLISHING.md).
 
 ## Choose a recipe
 

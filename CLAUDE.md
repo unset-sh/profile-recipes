@@ -6,8 +6,7 @@ This is `unset-sh/profile-recipes`: ready-made unset.sh profile layouts (recipes
 follows to build someone's profile.
 
 - **Belongs here:** recipes (`recipe.json`, `GUIDE.md`, sample records, assets, preview), the rules for applying
-  them, the validator that checks them, and human documentation in `docs/`. The guarded exporter ships only
-  `profile-recipes/` to `unset-sh/docs`; that repository owns site rendering and deployment.
+  them, the validator that checks them, and human documentation in `docs/`. Documentation publishing is retired; the exporter is a local utility only.
 - **Does not belong here:** the lexicon schemas (`schemas/upstream/` is a copy; the consumed source is `unset-sh/lexicons`), and the
   profile editor and its limits (`limits.json` mirrors the app).
 - **Uses:** `unset-sh/lexicons` for schema copies at an exact commit; `Undefined6799/unset` for separately pinned
