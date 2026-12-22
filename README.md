@@ -1,14 +1,29 @@
-# Profile recipes
+<h1 align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/readme/page-recipe-mobile-dark.png">
+    <source media="(max-width: 600px)" srcset="docs/readme/page-recipe-mobile-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/page-recipe-dark.png">
+    <img src="docs/readme/page-recipe-light.png" width="100%" alt="page-recipe">
+  </picture>
+</h1>
 
-Fifteen [unset.sh](https://unset.sh) profile recipes, with invented sample records, an interview guide, and desktop
-and mobile mockups. Each has a different reading order and purpose within the same profile theme and card controls.
+<p align="center"><strong>Fifteen starting points for your unset.sh page.</strong></p>
+<p align="center">
+  <a href="#choose-a-recipe">Browse all 15 recipes</a> ·
+  <a href="#use-a-recipe">Use a recipe</a> ·
+  <a href="DESIGN-REVIEW.md">Design review</a> ·
+  <a href="docs/_index.md">Documentation</a>
+</p>
 
-**Start with the [design review](DESIGN-REVIEW.md)** for research references, the changes to every recipe, repository
-findings, and privacy-preserving media options. Run `bun run previews` and open `dist/index.html` for the local
-browsable catalogue; it needs no server or external assets.
+Choose a layout by what you want visitors to do first. Each [unset.sh](https://unset.sh) recipe includes
+a guide, invented sample records and desktop and mobile mockups.
 
-The [human documentation](docs/_index.md) explains how to use a recipe, its architecture boundaries and the developer
-example. It is maintained and read here. The separate docs website and its mirror workflow have been [retired](.github/DOCS-PUBLISHING.md).
+| [Photographer](recipes/photographer/GUIDE.md) | [Journalist](recipes/journalist/GUIDE.md) | [Developer](recipes/developer/GUIDE.md) |
+| --- | --- | --- |
+| Show a photo series. | Lead with selected reporting. | Introduce a project and its code. |
+
+Run `bun run previews` and open `dist/index.html` to browse the catalogue locally without a server or external assets.
+The [design review](DESIGN-REVIEW.md) explains the research and privacy choices behind the layouts.
 
 ## Choose a recipe
 
