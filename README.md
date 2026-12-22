@@ -1,9 +1,9 @@
 <h1 align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/readme/page-recipe-mobile-dark.png">
-    <source media="(max-width: 600px)" srcset="docs/readme/page-recipe-mobile-light.png">
-    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/page-recipe-dark.png">
-    <img src="docs/readme/page-recipe-light.png" width="100%" alt="page-recipe">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/page-recipe-mobile-dark.png">
+    <source media="(max-width: 600px)" srcset="assets/readme/page-recipe-mobile-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/page-recipe-dark.png">
+    <img src="assets/readme/page-recipe-light.png" width="100%" alt="page-recipe">
   </picture>
 </h1>
 
